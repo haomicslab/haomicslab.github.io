@@ -211,9 +211,9 @@ address a:hover { color: var(--blue); text-decoration: underline; text-underline
     
 /* Lab group photo */
 .lab-group-photo {
-  width: 100%;
+  width: 85%;
+  max-width: 1000px;
   margin: 24px auto 32px;
-  text-align: center;
 }
 
 .lab-group-photo a {
@@ -223,8 +223,7 @@ address a:hover { color: var(--blue); text-decoration: underline; text-underline
 
 .lab-group-photo img {
   display: block;
-  width: 85%;
-  max-width: 1000px;
+  width: 100%;
   height: auto !important;
   max-height: none !important;
   aspect-ratio: auto !important;
@@ -234,22 +233,58 @@ address a:hover { color: var(--blue); text-decoration: underline; text-underline
   border-radius: 12px;
 }
 
+/* Photo caption */
 .lab-group-photo figcaption {
-  margin-top: 10px;
-  font-size: 14px;
+  width: 100%;
+  margin-top: 8px;
+  padding: 0;
   color: #777;
-  text-align: center;
+  font-size: 13px;
+  line-height: 1.7;
 }
 
+/* Photo date: right aligned */
+.lab-group-photo .group-photo-date {
+  text-align: right !important;
+  font-size: 13px;
+  font-style: italic;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+/* Photo members: left aligned */
+.lab-group-photo .group-photo-members {
+  text-align: left;
+  font-size: 13px;
+  color: #666;
+}
+
+.lab-group-photo .group-photo-members p {
+  margin: 2px 0;
+  line-height: 1.7;
+}
+
+.lab-group-photo .group-photo-members strong {
+  font-weight: 600;
+  color: #555;
+}
+
+/* Mobile layout */
 @media screen and (max-width: 700px) {
   .lab-group-photo {
+    width: 100%;
     margin: 18px auto 24px;
   }
 
   .lab-group-photo img {
-    width: 100%;
     border-radius: 8px;
   }
-}
+
+  .lab-group-photo .group-photo-members {
+    font-size: 12px;
+  }
+
+  .lab-group-photo .group-photo-date {
+    font-size: 12px;
   }
 }
