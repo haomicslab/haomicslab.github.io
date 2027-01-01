@@ -208,16 +208,21 @@ address a:hover { color: var(--blue); text-decoration: underline; text-underline
     object-fit: contain !important;
     border-radius: 9px;
 
-    
-/* Lab group photo */
+ /* ==============================
+   Lab group photo
+   ============================== */
+
 .lab-group-photo {
+  display: block;
   width: 85%;
   max-width: 1000px;
   margin: 24px auto 32px;
+  padding: 0;
 }
 
 .lab-group-photo a {
   display: block;
+  width: 100%;
   cursor: zoom-in;
 }
 
@@ -229,39 +234,55 @@ address a:hover { color: var(--blue); text-decoration: underline; text-underline
   aspect-ratio: auto !important;
   object-fit: contain !important;
   margin: 0 auto;
+  padding: 0;
   border: 0;
   border-radius: 12px;
 }
 
 /* Photo caption */
 .lab-group-photo figcaption {
-  width: 100%;
-  margin-top: 8px;
-  padding: 0;
+  display: block !important;
+  box-sizing: border-box;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 5px 0 0 !important;
+  padding: 0 !important;
+  font-size: 12px;
+  line-height: 1.4;
   color: #777;
-  font-size: 13px;
-  line-height: 1.7;
 }
 
-/* Photo date: right aligned */
+/* Photo date: bottom right */
 .lab-group-photo .group-photo-date {
+  display: flex !important;
+  justify-content: flex-end !important;
+  width: 100% !important;
   text-align: right !important;
-  font-size: 13px;
+  font-size: 12px;
   font-style: italic;
+  line-height: 1.4;
   color: #777;
-  margin-bottom: 10px;
+  margin: 0 0 4px !important;
+  padding: 0 !important;
 }
 
-/* Photo members: left aligned */
+/* Member names: compact layout */
 .lab-group-photo .group-photo-members {
-  text-align: left;
-  font-size: 13px;
+  display: block !important;
+  width: 100%;
+  text-align: left !important;
+  font-size: 12px;
+  line-height: 1.4 !important;
   color: #666;
+  margin: 0 !important;
+  padding: 0 !important;
 }
 
 .lab-group-photo .group-photo-members p {
-  margin: 2px 0;
-  line-height: 1.7;
+  display: inline !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: inherit !important;
 }
 
 .lab-group-photo .group-photo-members strong {
@@ -280,11 +301,9 @@ address a:hover { color: var(--blue); text-decoration: underline; text-underline
     border-radius: 8px;
   }
 
+  .lab-group-photo .group-photo-date,
   .lab-group-photo .group-photo-members {
-    font-size: 12px;
+    font-size: 11px;
+    line-height: 1.4;
   }
-
-  .lab-group-photo .group-photo-date {
-    font-size: 12px;
-  }
-}
+}   
